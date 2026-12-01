@@ -89,7 +89,7 @@
   {%- endstyle -%}
 
   <div class="product-page-map-section page-width">
-    <h3 class="product-map-label">{{ section.settings.label | default: 'Product Location' }}</h3>
+    <h2 class="product-map-label">{{ section.settings.label | default: 'Product Location' }}</h2>
     <div class="product-page-map-container" role="region" aria-label="Map showing origin location for {{ product.title | escape }}">
       <div id="single-product-map"></div>
     </div>
@@ -170,7 +170,7 @@
 
         const currentPopupContent = `
           <div class="product-page-map-popup">
-            <h4 class="product-page-map-popup__title">{{ product.title | escape }}</h4>
+            <h3 class="product-page-map-popup__title">{{ product.title | escape }}</h3>
             <span class="product-page-map-popup__badge">Current Product</span>
           </div>
         `;
@@ -194,7 +194,7 @@
 
                   const popupContent = `
                     <div class="product-page-map-popup">
-                      <h4 class="product-page-map-popup__title">${product.title}</h4>
+                      <h3 class="product-page-map-popup__title">${product.title}</h3>
                       <a href="${product.url}" class="product-page-map-popup__link">View Product</a>
                     </div>
                   `;
